@@ -3,3 +3,4 @@ for i in range(1, 31):
         continue
     print(i)
 print()
+сначала на меня потом на ма
